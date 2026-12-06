@@ -1,0 +1,2 @@
+# Cadastro de safra
+Documentacao da funcionalidade de cadastro de safra: cultura, area plantada e data de plantio.
